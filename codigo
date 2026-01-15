@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedro André - Analista de Dados</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        /* HEADER E NAVEGAÇÃO */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #3b82f6;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #e2e8f0;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6rem 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            min-height: 80vh;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            animation: slideInLeft 0.8s ease;
+            line-height: 1.2;
+        }
+
+        .hero-content .highlight {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            animation: slideInLeft 0.8s ease 0.2s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            animation: slideInLeft 0.8s ease 0.4s both;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #3b82f6;
+            color: #3b82f6;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            animation: slideInRight 0.8s ease;
+            position: relative;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            border-radius: 50%;
+            z-index: 0;
+            opacity: 0.2;
+            filter: blur(40px);
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 50%;
+            box-shadow: 0 30px 60px rgba(59, 130, 246, 0.3);
+            border: 3px solid rgba(59, 130, 246, 0.2);
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-image img:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 40px 80px rgba(59, 130, 246, 0.4);
+            border-color: rgba(59, 130, 246, 0.4);
+        }
+
+        /* SOBRE SECTION */
+        .sobre {
+            background: rgba(30, 41, 59, 0.8);
+            padding: 6rem 2rem;
+            margin: 3rem 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .sobre-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .sobre-text p {
+            margin-bottom: 1.5rem;
+            color: #cbd5e1;
+            font-size: 1.1rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .skill-card {
+            background: rgba(51, 65, 85, 0.5);
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .skill-card:hover {
+            background: rgba(59, 130, 246, 0.1);
+            border-color: #3b82f6;
+            transform: translateY(-5px);
+        }
+
+        .skill-card strong {
+            display: block;
+            color: #3b82f6;
+            margin-bottom: 0.5rem;
+        }
+
+        /* PROJETOS SECTION */
+        .projetos {
+            padding: 6rem 2rem;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: rgba(51, 65, 85, 0.3);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            border-radius: 0.75rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card.with-image {
+            flex-direction: column;
+        }
+
+        .project-image {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            background: rgba(51, 65, 85, 0.5);
+            padding: 1.5rem;
+        }
+
+        .project-inner {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .project-card:hover {
+            border-color: #3b82f6;
+            background: rgba(59, 130, 246, 0.05);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+        }
+
+        .project-header {
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            padding: 2rem;
+            min-height: 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .project-tech {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tech-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .project-content {
+            padding: 2rem;
+        }
+
+        .project-desc {
+            color: #cbd5e1;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+
+        .project-features {
+            margin: 1.5rem 0;
+        }
+
+        .project-features h4 {
+            color: #3b82f6;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .project-features ul {
+            list-style: none;
+            padding-left: 1rem;
+        }
+
+        .project-features li {
+            color: #cbd5e1;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .project-features li:before {
+            content: "✓ ";
+            color: #3b82f6;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .project-link {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            gap: 0.5rem;
+            color: #8b5cf6;
+        }
+
+        /* CONTATO SECTION */
+        .contato {
+            background: rgba(30, 41, 59, 0.8);
+            padding: 6rem 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact-content p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            background: rgba(59, 130, 246, 0.1);
+            border: 2px solid #3b82f6;
+            border-radius: 0.5rem;
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            background: #3b82f6;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* FOOTER */
+        footer {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 2rem;
+            text-align: center;
+            border-top: 1px solid rgba(148, 163, 184, 0.1);
+            color: #94a3b8;
+        }
+
+        /* ANIMAÇÕES */
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(15, 23, 42, 0.98);
+                padding: 2rem;
+                gap: 1rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 3rem 2rem;
+                min-height: auto;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-image {
+                order: -1;
+            }
+
+            .hero-image img {
+                max-width: 250px;
+            }
+
+            .sobre-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-links {
+                flex-direction: column;
+            }
+
+            .contact-link {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <div class="logo">PA</div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Olá! Sou <span class="highlight">Pedro André</span></h1>
+            <p>Analista de Dados em desenvolvimento | Python | Power BI | SQL | Apaixonado por transformar dados em insights</p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                <a href="#contato" class="btn btn-secondary">Entre em Contato</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="Fotolinkedin.png" alt="Pedro André">
+        </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="sobre-grid">
+                <div class="sobre-text">
+                    <p><strong>🎯 Quem Sou</strong></p>
+                    <p>Sou Pedro André, estudante de Análise e Desenvolvimento de Sistemas (5º período) com grande interesse em Dados. Atualmente trabalho como Assistente de TI na Pvax Consultoria, onde fortaleci minha base técnica e visão analítica.</p>
+                    <p><strong>🚀 Minha Jornada</strong></p>
+                    <p>Tenho conhecimentos em manipulação e tratamento de dados, Power BI e Excel avançado, SQL e estou sempre buscando aprender mais. Faço cursos complementares e desenvolvo projetos próprios para me aproximar do mercado de dados.</p>
+                    <p><strong>📩 Objetivo</strong></p>
+                    <p>Busco uma oportunidade para aplicar meus conhecimentos, crescer profissionalmente e contribuir com soluções baseadas em dados. Acredito que aprendizado constante e vontade de fazer a diferença são pilares essenciais!</p>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1.5rem; color: #3b82f6;">Habilidades Técnicas</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <strong>Python</strong>
+                            <small>Análise de Dados</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>SQL</strong>
+                            <small>Banco de Dados</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>Power BI</strong>
+                            <small>Visualização</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>Excel Avançado</strong>
+                            <small>Manipulação</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>Pandas</strong>
+                            <small>DataFrames</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>Streamlit</strong>
+                            <small>Apps Web</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>EDA</strong>
+                            <small>Análise Exploratória</small>
+                        </div>
+                        <div class="skill-card">
+                            <strong>Office 365</strong>
+                            <small>Suite Completa</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETOS SECTION -->
+    <section class="projetos" id="projetos">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card with-image">
+                    <img src="PainelVendas.png" alt="Dashboard Vendas" class="project-image">
+                    <div class="project-inner">
+                        <div class="project-header">
+                            <h3 class="project-title">Dashboard - Visão Geral Vendas</h3>
+                            <div class="project-tech">
+                                <span class="tech-badge">Power BI</span>
+                                <span class="tech-badge">DAX</span>
+                                <span class="tech-badge">SQL</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-desc">Dashboard completo de análise de vendas com indicadores em tempo real, faturamento total, produtos mais vendidos e análise por região.</p>
+                            <div class="project-features">
+                                <h4>Tecnologias Utilizadas:</h4>
+                                <ul>
+                                    <li>Manipulação e extração de dados</li>
+                                    <li>Modelagem de dados relacional</li>
+                                    <li>Medidas DAX avançadas</li>
+                                    <li>Visualizações interativas</li>
+                                    <li>Análise de performance de vendas</li>
+                                </ul>
+                            </div>
+                            <a href="#" class="project-link">Ver Projeto →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Automação de Análise de Dados</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Streamlit</span>
+                            <span class="tech-badge">Pandas</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <p class="project-desc">Aplicação web interativa que automatiza Análise Exploratória de Dados (EDA) com upload instantâneo de arquivos CSV ou Excel.</p>
+                        <div class="project-features">
+                            <h4>Funcionalidades:</h4>
+                            <ul>
+                                <li>Carregamento automático de CSV/Excel</li>
+                                <li>Análise de qualidade de dados</li>
+                                <li>Estatísticas descritivas</li>
+                                <li>Ranking de colunas numéricas (Top 5)</li>
+                                <li>Formatação brasileira de números</li>
+                            </ul>
+                        </div>
+                        <a href="https://lnkd.in/dyK-rMhT" class="project-link" target="_blank">Ver Projeto →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO SECTION -->
+    <section class="contato" id="contato">
+        <div class="contact-content">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <p>Estou sempre aberto a novas oportunidades, colaborações e para trocar ideias sobre dados e tecnologia. Entre em contato comigo!</p>
+            <div class="contact-links">
+                <a href="mailto:pedro.info0604@gmail.com" class="contact-link">📧 Email</a>
+                <a href="https://www.linkedin.com/in/pedro-andre-p06047" class="contact-link" target="_blank">💼 LinkedIn</a>
+                <a href="https://github.com" class="contact-link" target="_blank">🐙 GitHub</a>
+                <a href="tel:+5521986907197" class="contact-link">📱 WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Pedro André. Todos os direitos reservados. | Desenvolvido com ❤️</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
