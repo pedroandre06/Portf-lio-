@@ -709,7 +709,7 @@
             </div>
         </div>
         <div class="hero-image">
-            <img src="Fotolinkedin.png" alt="Pedro André">
+            <img src="https://imagizer.imageshack.com/img924/5439/G2q2XD.png" alt="Pedro André">
         </div>
     </section>
 
@@ -829,7 +829,7 @@
             <h2 class="section-title">Meus Projetos</h2>
             <div class="projects-grid">
                 <div class="project-card with-image">
-                    <img src="PainelVendas.png" alt="Dashboard Vendas" class="project-image">
+                    <img src="https://imagizer.imageshack.com/img922/2658/KcnRm8.png" alt="Dashboard Vendas" class="project-image">
                     <div class="project-inner">
                         <div class="project-header">
                             <h3 class="project-title">📊 Dashboard - Visão Geral Vendas</h3>
@@ -892,8 +892,8 @@
                 </div>
 
                 <div class="project-card" style="display: flex; flex-direction: column; justify-content: center; padding: 2rem; gap: 1.5rem;">
-                    <img src="image.png" alt="Análise de Dados - Gráficos" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
-                    <img src="imagemautomacao.png" alt="Automação de Análise de Dados" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
+                    <img src="https://imagizer.imageshack.com/img924/3535/posWLG.png" alt="Análise de Dados - Gráficos" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
+                    <img src="https://imagizer.imageshack.com/img922/8966/vgAgz9.png" alt="Automação de Análise de Dados" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
                 </div>
             </div>
         </div>
