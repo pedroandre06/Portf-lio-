@@ -192,7 +192,7 @@
         .hero-image img {
             width: 100%;
             max-width: 380px;
-            height: 450px;
+            aspect-ratio: 1;
             border-radius: 50%;
             box-shadow: 0 30px 60px rgba(59, 130, 246, 0.3);
             border: 3px solid rgba(59, 130, 246, 0.2);
@@ -689,13 +689,14 @@
 <h1>Olá! Sou <span class="highlight">Pedro André</span></h1>
 <p>Engenheiro de Dados Jr. | dbt · Microsoft Fabric · SQL · Python · Power BI</p>
 <div class="hero-buttons"><a href="#projetos" class="btn btn-primary">Ver projetos</a><a href="#contato" class="btn btn-secondary">Entre em contato</a></div></div>
-<div class="hero-image"><img src="https://imagizer.imageshack.com/img924/5439/G2q2XD.png" alt="Pedro André"></div></section>
+<div class="hero-image"><img src="foto.jpg" alt="Pedro André"></div></section>
 
 <section class="sobre" id="sobre"><div class="container"><h2 class="section-title">Sobre mim</h2><div class="sobre-grid">
 <div class="sobre-text">
-<p>Sou Engenheiro de Dados Júnior, com atuação em todo o ciclo de dados: da ingestão à análise estratégica, passando pela construção de pipelines e pela modelagem em ambientes de Data Warehouse.</p>
-<p>Tenho uma visão analítica voltada à resolução de problemas e à melhoria contínua de processos.</p>
-<p>Quero crescer na área de Dados (Análise, Engenharia ou Ciência), gerando insights e decisões que tragam valor real ao negócio.</p></div>
+<p>Sou Engenheiro de Dados Júnior, com experiência no desenvolvimento de soluções para ingestão, transformação, modelagem e disponibilização de dados, contribuindo para arquiteturas analíticas confiáveis e escaláveis.</p>
+<p>Atuo com processos ETL/ELT, pipelines de dados, modelagem com dbt em arquitetura Medalhão, consultas SQL e processamento no Microsoft Fabric, além de serviços Azure como Storage, checkpoints e Key Vault.</p>
+<p>Também desenvolvo dashboards no Power BI com DAX, uso Git e Azure DevOps e tenho conhecimentos em APIs REST, testes automatizados e de desempenho com Postman, k6 e Python.</p>
+<p>Tenho perfil analítico e busco soluções que priorizem qualidade, segurança, desempenho, automação e governança de dados.</p></div>
 <div class="skills-grid">
 <div class="skill-card"><strong>dbt &amp; DW</strong><small>Bronze, Silver e Gold</small></div>
 <div class="skill-card"><strong>SQL avançado</strong><small>SQL Server e otimização</small></div>
@@ -707,6 +708,7 @@
 <div class="skill-card"><strong>Delta Lake</strong><small>Partições e Delta Log</small></div>
 <div class="skill-card"><strong>Git &amp; DevOps</strong><small>Versionamento e documentação</small></div>
 <div class="skill-card"><strong>Análise estatística</strong><small>EDA e previsão de perdas</small></div>
+<div class="skill-card"><strong>APIs &amp; testes</strong><small>REST, Postman e k6</small></div>
 </div></div></div></section>
 
 <section class="experiencia" id="experiencia"><div class="container"><h2 class="section-title">Experiência profissional</h2><div class="experiencia-grid">
@@ -728,6 +730,10 @@
 <div class="project-content"><p class="project-desc">Visão geral de vendas com faturamento total, produtos mais vendidos e análise por região.</p></div></div></div>
 <div class="project-card"><img src="https://imagizer.imageshack.com/img922/8966/vgAgz9.png" alt="Automação de Análise de Dados" class="project-image"><div class="project-inner"><div class="project-header"><h3 class="project-title">Automação de Análise de Dados</h3><div class="project-tech"><span class="tech-badge">Python</span><span class="tech-badge">Streamlit</span><span class="tech-badge">Pandas</span></div></div>
 <div class="project-content"><p class="project-desc">Aplicação web que faz a análise exploratória de arquivos CSV ou Excel: qualidade dos dados, estatísticas e ranking, com formatação brasileira.</p><a href="https://github.com/pedroandre06/Projetos-Analise-de-Dados" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Análise Financeira</h3><div class="project-tech"><span class="tech-badge">Power BI</span><span class="tech-badge">DAX</span><span class="tech-badge">Power Query</span></div></div>
+<div class="project-content"><p class="project-desc">Dashboard com receitas, despesas e margem de lucro, com tratamento dos dados em linguagem M. Feito em curso da Data Science Academy.</p></div></div></div>
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Banco de Dados Relacional</h3><div class="project-tech"><span class="tech-badge">MySQL</span><span class="tech-badge">SQL</span><span class="tech-badge">Modelagem</span></div></div>
+<div class="project-content"><p class="project-desc">Modelagem de tabelas e chaves, importação de CSV e consultas para analisar produtos, preços e estoque.</p></div></div></div>
 <div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Plataforma de Estudos</h3><div class="project-tech"><span class="tech-badge">Python</span><span class="tech-badge">Flask</span><span class="tech-badge">PostgreSQL</span></div></div>
 <div class="project-content"><p class="project-desc">Aplicação web com resumos, flashcards, quizzes e simulados para a pós em Engenharia de Dados.</p><a href="https://github.com/pedroandre06/Plataforma_Estudo" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
 <div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Bistrô Du Rei</h3><div class="project-tech"><span class="tech-badge">HTML</span><span class="tech-badge">Site para negócio</span></div></div>
@@ -738,22 +744,18 @@
 
 <section class="certificados" id="certificados"><div class="container"><h2 class="section-title">Formação</h2><div class="certificados-grid">
 <div class="certificate-card"><h3 class="certificate-title">Pós-graduação em Engenharia de Dados</h3><p class="certificate-org">Em andamento</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Análise e Desenvolvimento de Sistemas</h3><p class="certificate-org">Tecnólogo</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Análise e Desenvolvimento de Sistemas</h3><p class="certificate-org">Anhanguera · Concluído</p></div>
 </div><h2 class="section-title" style="margin-top:4rem">Cursos e certificações</h2><div class="certificados-grid">
 <div class="certificate-card"><h3 class="certificate-title">Databricks Fundamentals Accreditation</h3><p class="certificate-org">Databricks · 2026</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Microsoft Fabric</h3><p class="certificate-org">Udemy · 2026</p></div>
 <div class="certificate-card"><h3 class="certificate-title">DBT Core Completo</h3><p class="certificate-org">Udemy</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Microsoft Fabric</h3><p class="certificate-org">Udemy</p></div>
 <div class="certificate-card"><h3 class="certificate-title">Fundamentos de Engenharia de Dados</h3><p class="certificate-org">Data Science Academy</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Power BI para BI e Data Science</h3><p class="certificate-org">Data Science Academy</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Analista de Dados – Big Data (120h)</h3><p class="certificate-org">Senac Niterói</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Pandas, NumPy e Streamlit</h3><p class="certificate-org">Senac Niterói</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Análise de Dados com Python</h3><p class="certificate-org">UNOPAR</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Excel Avançado</h3><p class="certificate-org">Firjan SENAI</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Introdução à Ciência de Dados (6h)</h3><p class="certificate-org">Santander Open Academy · 2026</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Power BI (8h)</h3><p class="certificate-org">Santander Open Academy · 2026</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Modelos de Gestão (60h)</h3><p class="certificate-org">Colaboraread · 2024</p></div>
-<div class="certificate-card"><h3 class="certificate-title">Introdução à Linguagem Python (15h)</h3><p class="certificate-org">Colaboraread · 2024</p></div>
-<div class="certificate-card"><h3 class="certificate-title">SharePoint (2h)</h3><p class="certificate-org">Escola Virtual · 2024</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Power BI para BI e Data Science</h3><p class="certificate-org">Data Science Academy · 2026</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Analista de Dados – Big Data</h3><p class="certificate-org">Senac RJ · 2026</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Introdução à Ciência de Dados</h3><p class="certificate-org">Santander Open Academy · 2026</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Power BI</h3><p class="certificate-org">Santander Open Academy · 2026</p></div>
+<div class="certificate-card"><h3 class="certificate-title">SharePoint</h3><p class="certificate-org">Unopar</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Análise de Dados com Python</h3><p class="certificate-org">Unopar</p></div>
 </div></div></section>
 
 <section class="projetos" id="servicos"><div class="container"><h2 class="section-title">Serviços freelance</h2><div class="certificados-grid">
