@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pedro André - Analista de Dados</title>
+    <title>Pedro André - Engenheiro de Dados Jr.</title>
+    <meta name="description" content="Portfólio de Pedro André: pipelines de dados com dbt, Microsoft Fabric, SQL e Power BI.">
     <style>
         * {
             margin: 0;
@@ -275,7 +276,7 @@
 
         .projects-grid {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 2rem;
         }
 
@@ -679,245 +680,89 @@
                 justify-content: center;
             }
         }
+        section { scroll-margin-top: 70px; }
     </style>
 </head>
 <body>
-    <!-- HEADER -->
-    <header>
-        <nav>
-            <div class="logo">PA</div>
-            <button class="menu-toggle" id="menuToggle">☰</button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#hero">Início</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#experiencia">Experiência</a></li>
-                <li><a href="#certificados">Certificados</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
+<header><nav><div class="logo">PA</div><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button><ul class="nav-links" id="navLinks"><li><a href="#hero">Início</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#experiencia">Experiência</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#certificados">Formação</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#contato">Contato</a></li></ul></nav></header>
+<section class="hero" id="hero"><div class="hero-content">
+<h1>Olá! Sou <span class="highlight">Pedro André</span></h1>
+<p>Engenheiro de Dados Jr. | dbt · Microsoft Fabric · SQL · Python · Power BI</p>
+<div class="hero-buttons"><a href="#projetos" class="btn btn-primary">Ver projetos</a><a href="#contato" class="btn btn-secondary">Entre em contato</a></div></div>
+<div class="hero-image"><img src="https://imagizer.imageshack.com/img924/5439/G2q2XD.png" alt="Pedro André"></div></section>
 
-    <!-- HERO SECTION -->
-    <section class="hero" id="hero">
-        <div class="hero-content">
-            <h1>Olá! Sou <span class="highlight">Pedro André</span></h1>
-            <p>Analista de Dados em desenvolvimento | Python | Power BI | SQL | Especializado em análise exploratória e visualização de dados</p>
-            <div class="hero-buttons">
-                <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
-                <a href="#contato" class="btn btn-secondary">Entre em Contato</a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <img src="https://imagizer.imageshack.com/img924/5439/G2q2XD.png" alt="Pedro André">
-        </div>
-    </section>
+<section class="sobre" id="sobre"><div class="container"><h2 class="section-title">Sobre mim</h2><div class="sobre-grid">
+<div class="sobre-text">
+<p>Sou Engenheiro de Dados Júnior, com atuação em todo o ciclo de dados: da ingestão à análise estratégica, passando pela construção de pipelines e pela modelagem em ambientes de Data Warehouse.</p>
+<p>Tenho uma visão analítica voltada à resolução de problemas e à melhoria contínua de processos.</p>
+<p>Quero crescer na área de Dados (Análise, Engenharia ou Ciência), gerando insights e decisões que tragam valor real ao negócio.</p></div>
+<div class="skills-grid">
+<div class="skill-card"><strong>dbt &amp; DW</strong><small>Bronze, Silver e Gold</small></div>
+<div class="skill-card"><strong>SQL avançado</strong><small>SQL Server e otimização</small></div>
+<div class="skill-card"><strong>Microsoft Fabric</strong><small>Direct Lake</small></div>
+<div class="skill-card"><strong>Power BI</strong><small>DAX e Power Query</small></div>
+<div class="skill-card"><strong>Python</strong><small>Pandas, NumPy, Streamlit</small></div>
+<div class="skill-card"><strong>Airflow &amp; Trino</strong><small>Orquestração e consultas</small></div>
+<div class="skill-card"><strong>Azure</strong><small>Blob, Key Vault, ADLS Gen2</small></div>
+<div class="skill-card"><strong>Delta Lake</strong><small>Partições e Delta Log</small></div>
+<div class="skill-card"><strong>Git &amp; DevOps</strong><small>Versionamento e documentação</small></div>
+<div class="skill-card"><strong>Análise estatística</strong><small>EDA e previsão de perdas</small></div>
+</div></div></div></section>
 
-    <!-- SOBRE SECTION -->
-    <section class="sobre" id="sobre">
-        <div class="container">
-            <h2 class="section-title">Sobre Mim</h2>
-            <div class="sobre-grid">
-                <div class="sobre-text">
-                    <p><strong>🎯 Quem Sou</strong></p>
-                    <p>Sou Pedro André, estudante de Análise e Desenvolvimento de Sistemas (5º período) com grande interesse em Dados. Atualmente trabalho como Assistente de TI na Pvax Consultoria, onde fortaleci minha base técnica e visão analítica.</p>
-                    <p><strong>🚀 Minha Jornada</strong></p>
-                    <p>Tenho conhecimentos em manipulação e tratamento de dados, Power BI e Excel avançado, SQL e estou sempre buscando aprender mais. Faço cursos complementares e desenvolvo projetos próprios para me aproximar do mercado de dados.</p>
-                    <p><strong>📩 Objetivo</strong></p>
-                    <p>Busco uma oportunidade para aplicar meus conhecimentos, crescer profissionalmente e contribuir com soluções baseadas em dados. Acredito que aprendizado constante e vontade de fazer a diferença são pilares essenciais!</p>
-                </div>
-                <div>
-                    <h3 style="margin-bottom: 1.5rem; color: #3b82f6;">Habilidades Técnicas</h3>
-                    <div class="skills-grid">
-                        <div class="skill-card">
-                            <strong>Python</strong>
-                            <small>Análise de Dados</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>SQL</strong>
-                            <small>Banco de Dados</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>Power BI</strong>
-                            <small>Visualização</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>Excel Avançado</strong>
-                            <small>Manipulação</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>Pandas</strong>
-                            <small>DataFrames</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>Streamlit</strong>
-                            <small>Apps Web</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>EDA</strong>
-                            <small>Análise Exploratória</small>
-                        </div>
-                        <div class="skill-card">
-                            <strong>Office 365</strong>
-                            <small>Suite Completa</small>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="experiencia" id="experiencia"><div class="container"><h2 class="section-title">Experiência profissional</h2><div class="experiencia-grid">
+<div class="experience-card">
+<h3 class="experience-title">Engenheiro de Dados Jr. / Assistente de Dados</h3>
+<p class="experience-company">Pvax Consultoria · <span class="experience-period">Atualmente</span></p>
+<ul class="experience-desc" style="padding-left:1.2rem"><li>Pipelines de dados com dbt e arquitetura medalhão em ambiente de Data Warehouse</li><li>Consultas SQL e SQL Server para extração, validação e análise</li><li>Modelagem de dados e modelos semânticos em Power BI, com DAX, Power Query (M) e Direct Lake</li><li>Orquestração com Airflow, consultas distribuídas com Trino e práticas de DevOps em ETL</li><li>Azure: Blob Storage, Key Vault e ADLS Gen2, com dados particionados e Delta Log</li><li>Modelos de previsão de perdas para apoio à decisão</li></ul>
+<div class="experience-techs"><span class="experience-badge">dbt</span><span class="experience-badge">SQL</span><span class="experience-badge">Fabric</span><span class="experience-badge">Power BI</span><span class="experience-badge">Airflow</span><span class="experience-badge">Trino</span><span class="experience-badge">Azure</span></div></div><div class="experience-card">
+<h3 class="experience-title">Assistente de T.I.</h3>
+<p class="experience-company">Pvax Consultoria · <span class="experience-period">Setembro 2024 – Julho 2026</span></p>
+<ul class="experience-desc" style="padding-left:1.2rem"><li>Suporte técnico a computadores, impressoras e rede; instalação e manutenção de software e hardware</li><li>Atendimento a chamados internos, organização da rede local e automação de rotinas</li></ul>
+<div class="experience-techs"><span class="experience-badge">Suporte</span><span class="experience-badge">Redes</span><span class="experience-badge">Automação</span></div></div>
+</div></div></section>
 
-    <!-- EXPERIÊNCIA SECTION -->
-    <section class="experiencia" id="experiencia">
-        <div class="container">
-            <h2 class="section-title">🏢 Experiência Profissional</h2>
-            <div class="experiencia-grid">
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div>
-                            <h3 class="experience-title">💼 Assistente de TI</h3>
-                            <p class="experience-company">Pvax Consultoria e Logística</p>
-                            <p class="experience-period">Desde dezembro/2024</p>
-                        </div>
-                    </div>
-                    <p class="experience-desc">Atuação em suporte técnico, infraestrutura de rede e gestão de sistemas. Responsável por manutenção de equipamentos, configuração de servidores e automação de rotinas, com apoio crescente em projetos de análise de dados.</p>
-                    <div class="experience-techs">
-                        <span class="experience-badge">🖥️ Active Directory</span>
-                        <span class="experience-badge">☁️ SharePoint Online</span>
-                        <span class="experience-badge">🌐 Redes</span>
-                        <span class="experience-badge">⚙️ Infraestrutura</span>
-                        <span class="experience-badge">📊 Automação</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="projetos" id="projetos"><div class="container"><h2 class="section-title">Projetos</h2><div class="projects-grid">
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Lakehouse Wind Power</h3><div class="project-tech"><span class="tech-badge">Microsoft Fabric</span><span class="tech-badge">PySpark</span><span class="tech-badge">Delta</span></div></div>
+<div class="project-content"><p class="project-desc">Projeto pessoal em desenvolvimento: ingestão de um CSV de dados eólicos em um Lakehouse e tratamento em notebook PySpark, gravando em Parquet/Delta.</p></div></div></div>
+<div class="project-card"><img src="https://imagizer.imageshack.com/img922/2658/KcnRm8.png" alt="Dashboard de Vendas" class="project-image"><div class="project-inner"><div class="project-header"><h3 class="project-title">Dashboard de Vendas</h3><div class="project-tech"><span class="tech-badge">Power BI</span><span class="tech-badge">DAX</span><span class="tech-badge">SQL</span></div></div>
+<div class="project-content"><p class="project-desc">Visão geral de vendas com faturamento total, produtos mais vendidos e análise por região.</p></div></div></div>
+<div class="project-card"><img src="https://imagizer.imageshack.com/img922/8966/vgAgz9.png" alt="Automação de Análise de Dados" class="project-image"><div class="project-inner"><div class="project-header"><h3 class="project-title">Automação de Análise de Dados</h3><div class="project-tech"><span class="tech-badge">Python</span><span class="tech-badge">Streamlit</span><span class="tech-badge">Pandas</span></div></div>
+<div class="project-content"><p class="project-desc">Aplicação web que faz a análise exploratória de arquivos CSV ou Excel: qualidade dos dados, estatísticas e ranking, com formatação brasileira.</p><a href="https://github.com/pedroandre06/Projetos-Analise-de-Dados" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Plataforma de Estudos</h3><div class="project-tech"><span class="tech-badge">Python</span><span class="tech-badge">Flask</span><span class="tech-badge">PostgreSQL</span></div></div>
+<div class="project-content"><p class="project-desc">Aplicação web com resumos, flashcards, quizzes e simulados para a pós em Engenharia de Dados.</p><a href="https://github.com/pedroandre06/Plataforma_Estudo" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Bistrô Du Rei</h3><div class="project-tech"><span class="tech-badge">HTML</span><span class="tech-badge">Site para negócio</span></div></div>
+<div class="project-content"><p class="project-desc">Site para um restaurante de comida caseira, com cardápio, galeria e contato.</p><a href="https://github.com/pedroandre06/bistro_du_rei" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
+<div class="project-card"><div class="project-inner"><div class="project-header"><h3 class="project-title">Dutra Festa</h3><div class="project-tech"><span class="tech-badge">HTML</span><span class="tech-badge">WhatsApp</span></div></div>
+<div class="project-content"><p class="project-desc">Site de aluguel de decoração de festas, com catálogo, galeria e pedido de orçamento.</p><a href="https://github.com/pedroandre06/Site_Dutra" class="project-link" target="_blank" rel="noopener">Ver projeto →</a></div></div></div>
+</div></div></section>
 
-    <!-- CERTIFICADOS SECTION -->
-    <section class="certificados" id="certificados">
-        <div class="container">
-            <h2 class="section-title">📜 Certificações e Cursos</h2>
-            <div class="certificados-grid">
-                <div class="certificate-card">
-                    <div class="certificate-icon">📚</div>
-                    <h3 class="certificate-title">Fundamentos de TI</h3>
-                    <p class="certificate-org">EV - Educação Vocacional</p>
-                    <p class="certificate-hours">7 horas | Novembro 2024</p>
-                </div>
-                <div class="certificate-card">
-                    <div class="certificate-icon">🐍</div>
-                    <h3 class="certificate-title">Introdução à Linguagem Python</h3>
-                    <p class="certificate-org">Colabora Read</p>
-                    <p class="certificate-hours">15 horas | 1º Semestre 2024</p>
-                </div>
-                <div class="certificate-card">
-                    <div class="certificate-icon">📊</div>
-                    <h3 class="certificate-title">Análise de Dados com Python</h3>
-                    <p class="certificate-org">Colabora Read</p>
-                    <p class="certificate-hours">15 horas | 1º Semestre 2024</p>
-                </div>
-                <div class="certificate-card">
-                    <div class="certificate-icon">📈</div>
-                    <h3 class="certificate-title">Modelos de Gestão</h3>
-                    <p class="certificate-org">Colabora Read</p>
-                    <p class="certificate-hours">60 horas | 2º Semestre 2024</p>
-                </div>
-            </div>
-        </div>
-    <section class="projetos" id="projetos">
-        <div class="container">
-            <h2 class="section-title">Meus Projetos</h2>
-            <div class="projects-grid">
-                <div class="project-card with-image">
-                    <img src="https://imagizer.imageshack.com/img922/2658/KcnRm8.png" alt="Dashboard Vendas" class="project-image">
-                    <div class="project-inner">
-                        <div class="project-header">
-                            <h3 class="project-title">📊 Dashboard - Visão Geral Vendas</h3>
-                            <div class="project-tech">
-                                <span class="tech-badge">📈 Power BI</span>
-                                <span class="tech-badge">🔧 DAX</span>
-                                <span class="tech-badge">🗄️ SQL</span>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <p class="project-desc">Dashboard completo de análise de vendas com indicadores em tempo real, faturamento total, produtos mais vendidos e análise por região.</p>
-                            <div class="project-features">
-                                <h4>Tecnologias Utilizadas:</h4>
-                                <ul>
-                                    <li>Manipulação e extração de dados</li>
-                                    <li>Modelagem de dados relacional</li>
-                                    <li>Medidas DAX avançadas</li>
-                                    <li>Visualizações interativas</li>
-                                    <li>Análise de performance de vendas</li>
-                                </ul>
-                            </div>
-                            <a href="#" class="project-link">Ver Projeto →</a>
-                        </div>
-                    </div>
-                </div>
+<section class="certificados" id="certificados"><div class="container"><h2 class="section-title">Formação</h2><div class="certificados-grid">
+<div class="certificate-card"><h3 class="certificate-title">Pós-graduação em Engenharia de Dados</h3><p class="certificate-org">Em andamento</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Análise e Desenvolvimento de Sistemas</h3><p class="certificate-org">Tecnólogo</p></div>
+</div><h2 class="section-title" style="margin-top:4rem">Cursos e certificações</h2><div class="certificados-grid">
+<div class="certificate-card"><h3 class="certificate-title">DBT Core Completo</h3><p class="certificate-org">Udemy</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Microsoft Fabric</h3><p class="certificate-org">Udemy</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Fundamentos de Engenharia de Dados</h3><p class="certificate-org">Data Science Academy</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Power BI para BI e Data Science</h3><p class="certificate-org">Data Science Academy</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Analista de Dados – Big Data (120h)</h3><p class="certificate-org">Senac Niterói</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Pandas, NumPy e Streamlit</h3><p class="certificate-org">Senac Niterói</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Análise de Dados com Python</h3><p class="certificate-org">UNOPAR</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Excel Avançado</h3><p class="certificate-org">Firjan SENAI</p></div>
+</div></div></section>
 
-                <div class="project-card with-image">
-                    <div class="project-inner">
-                        <div class="project-header">
-                            <h3 class="project-title">⚙️ Automação de Análise de Dados</h3>
-                            <div class="project-tech">
-                                <span class="tech-badge">🐍 Python</span>
-                                <span class="tech-badge">🌐 Streamlit</span>
-                                <span class="tech-badge">📊 Pandas</span>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <p class="project-desc">Aplicação web interativa que automatiza Análise Exploratória de Dados (EDA) com upload instantâneo de arquivos CSV ou Excel.</p>
-                            <div class="project-features">
-                                <h4>Funcionalidades:</h4>
-                                <ul>
-                                    <li>Carregamento automático de CSV/Excel</li>
-                                    <li>Análise de qualidade de dados</li>
-                                    <li>Estatísticas descritivas</li>
-                                    <li>Ranking de colunas numéricas (Top 5)</li>
-                                    <li>Formatação brasileira de números</li>
-                                </ul>
-                            </div>
-                            <div class="project-features">
-                                <h4>Tecnologias Utilizadas:</h4>
-                                <ul>
-                                    <li><strong>Pandas:</strong> Manipulação e transformação de dados em DataFrames</li>
-                                    <li><strong>Streamlit:</strong> Framework para criar aplicação web interativa</li>
-                                    <li><strong>Locale:</strong> Formatação brasileira de números (ponto de milhar e vírgula decimal)</li>
-                                </ul>
-                            </div>
-                            <a href="https://lnkd.in/dyK-rMhT" class="project-link" target="_blank">Ver Projeto →</a>
-                        </div>
-                    </div>
-                </div>
+<section class="projetos" id="servicos"><div class="container"><h2 class="section-title">Serviços freelance</h2><div class="certificados-grid">
+<div class="certificate-card"><h3 class="certificate-title">Sites para pequenos negócios</h3><p class="certificate-org">Página com fotos, serviços e botão de WhatsApp</p></div>
+<div class="certificate-card"><h3 class="certificate-title">Dashboards em Power BI</h3><p class="certificate-org">Vendas, estoque e pedidos</p></div>
+</div></div></section>
 
-                <div class="project-card" style="display: flex; flex-direction: column; justify-content: center; padding: 2rem; gap: 1.5rem;">
-                    <img src="https://imagizer.imageshack.com/img924/3535/posWLG.png" alt="Análise de Dados - Gráficos" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
-                    <img src="https://imagizer.imageshack.com/img922/8966/vgAgz9.png" alt="Automação de Análise de Dados" style="max-width: 100%; height: auto; border-radius: 0.75rem;">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTATO SECTION -->
-    <section class="contato" id="contato">
-        <div class="contact-content">
-            <h2 class="section-title">Vamos Conversar?</h2>
-            <p>Estou sempre aberto a novas oportunidades, colaborações e para trocar ideias sobre dados e tecnologia. Entre em contato comigo!</p>
-            <div class="contact-links">
-                <a href="mailto:pedro.info0604@gmail.com" class="contact-link">📧 Email</a>
-                <a href="https://www.linkedin.com/in/pedro-andre-p06047" class="contact-link" target="_blank">💼 LinkedIn</a>
-                <a href="https://github.com" class="contact-link" target="_blank">🐙 GitHub</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2025 Pedro André. Todos os direitos reservados.</p>
-    </footer>
-
-    <script>
+<section class="contato" id="contato"><div class="contact-content"><h2 class="section-title">Vamos conversar?</h2>
+<p>Aberto a oportunidades, projetos e trocas sobre dados e tecnologia.</p><div class="contact-links">
+<a href="https://wa.me/5521986907197" class="contact-link" target="_blank" rel="noopener">WhatsApp</a>
+<a href="mailto:pedro.info0604@gmail.com" class="contact-link">Email</a>
+<a href="https://www.linkedin.com/in/pedro-andre-p06047" class="contact-link" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/pedroandre06" class="contact-link" target="_blank" rel="noopener">GitHub</a></div></div></section>
+<footer><p>&copy; 2026 Pedro André</p></footer>
+<script>
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
 
